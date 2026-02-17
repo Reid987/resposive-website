@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>responsive website</title>
+    <style>
+        :root {
+            --dark-blue: #00b7ff;
+            --light-green: #69e1ff;
+            --yellow: #fdff88;
+            --orange: #74c7ff;
+            --salmon: #ffe397;
+        }
+
+        .container {
+            color: var(--dark-blue);
+            font-size: 20px;
+            font-weight: bold;
+            min-height: 100vh;
+            background-color: var(--yellow);
+        }
+
+        .row {
+            border: 1px solid var(--dark-blue);
+            min-height: 50px;
+        }
+
+        [class^="col-"] {
+            border: 1px solid var(--light-green);
+            min-height: 50px;
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="row">
+            <h1>Agartha</h1>
+        </div>
+
+
+        <div class="row">
+            <img class="img-fluid" src="img/images.jpg">
+        </div>
+
+
+        <div class="row">
+            <div class="col-6">Agartha is a legendary underground kingdom said to exist inside the Earth.
+The idea comes from 19th–early 20th century occult and mystical writings, especially in Theosophy and esoteric literature. Agartha was described as a vast, advanced civilization living beneath the surface, sometimes ruled by a being called the “King of the World.” It was often linked to the Hollow Earth theory—the belief that the Earth is hollow and inhabited.
+There’s no scientific evidence that Agartha exists. It’s considered a myth or piece of esoteric folklore, but it has influenced fiction, conspiracy theories, and adventure stories ever since.
+</div>
+            <div class="col-6">Yakub is a scientist who, thousands of years ago, created white people through a selective breeding experiment on an island. This is a religious/mythic teaching, not history or science.
+</div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-4"> <img class="img-fluid" src="img/download (1).jpg"></div>
+            <div class="col-4"> <img class="img-fluid" src="img/download.jpg"></div>
+            <div class="col-4"> <img class="img-fluid" src="img/images.jpg"></div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
